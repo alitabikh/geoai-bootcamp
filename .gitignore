@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- GeoAI bootcamp ---
+# data & outputs (never in Git)
+data/
+outputs/
+# editor / OS
+.vscode/
+Thumbs.db
+desktop.ini
